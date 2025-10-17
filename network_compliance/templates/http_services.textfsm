@@ -1,0 +1,5 @@
+Value Negation (no\s+|)
+Value Command (ip http [^\r\n]+)
+
+Start
+  ^${Negation}${Command}\s*$$ -> Record
